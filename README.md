@@ -92,13 +92,13 @@ public class RoshniSoni {
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=roshni-soni689&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=roshni-soni689&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=roshnisoni73529&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=roshnisoni73529&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=roshni-soni689&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=roshnisoni73529&theme=tokyonight&hide_border=true" />
 </div>
 
 ---
@@ -128,6 +128,6 @@ public class RoshniSoni {
 
 **💬 Let's connect and build something amazing together!**
 
-![Profile Views](https://komarev.com/ghpvc/?username=roshni-soni689&color=blueviolet&style=flat-square)
+![Profile Views](https://komarev.com/ghpvc/?username=roshnisoni73529&color=blueviolet&style=flat-square)
 
 </div>
